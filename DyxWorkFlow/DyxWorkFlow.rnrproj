@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <BuildTasksDirectory Condition=" '$(BuildTasksDirectory)' == ''">$(MSBuildProgramFiles32)\MSBuild\Microsoft\Dynamics\AX</BuildTasksDirectory>
+    <Model>DyxBootcampTechnical</Model>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <OutputPath>bin</OutputPath>
+    <SchemaVersion>2.0</SchemaVersion>
+    <GenerateCrossReferences>True</GenerateCrossReferences>
+    <RunAppCheckerRules>False</RunAppCheckerRules>
+    <LogAppcheckerDiagsAsErrors>False</LogAppcheckerDiagsAsErrors>
+    <DeployOnline>False</DeployOnline>
+    <ProjectGuid>{8b21ca50-57a6-4e17-bc2c-f6e780dc9e85}</ProjectGuid>
+    <Name>DyxWorkFlow</Name>
+    <RootNamespace>DyxWorkFlow</RootNamespace>
+    <StartupType>Class</StartupType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <Configuration>Debug</Configuration>
+    <DBSyncInBuild>True</DBSyncInBuild>
+    <GenerateFormAdaptors>False</GenerateFormAdaptors>
+    <Company>
+    </Company>
+    <Partition>initial</Partition>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DataEntityExpandParentChildRelations>False</DataEntityExpandParentChildRelations>
+    <DataEntityUseLabelTextAsFieldName>False</DataEntityUseLabelTextAsFieldName>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Action Menu Items\" />
+    <Folder Include="Base Enums\" />
+    <Folder Include="Display Menu Items\" />
+    <Folder Include="Forms\" />
+    <Folder Include="Menu Extensions\" />
+    <Folder Include="Classes" />
+    <Folder Include="Workflow Approvals\" />
+    <Folder Include="Workflow Types" />
+    <Folder Include="Workflow Categories" />
+    <Folder Include="Simple Queries\" />
+    <Folder Include="Tables\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AxClass\DyxCustomWorkflowApprovalEventHandler">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowApprovalEventHandler</Name>
+      <Link>Classes\DyxCustomWorkflowApprovalEventHandler</Link>
+    </Content>
+    <Content Include="AxClass\DyxCustomWorkflowApprovalResubmitActionMgr">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowApprovalResubmitActionMgr</Name>
+      <Link>Classes\DyxCustomWorkflowApprovalResubmitActionMgr</Link>
+    </Content>
+    <Content Include="AxClass\DyxCustomWorkflowTypeDocument">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowTypeDocument</Name>
+      <Link>Classes\DyxCustomWorkflowTypeDocument</Link>
+    </Content>
+    <Content Include="AxClass\DyxCustomWorkflowTypeEventHandler">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowTypeEventHandler</Name>
+      <Link>Classes\DyxCustomWorkflowTypeEventHandler</Link>
+    </Content>
+    <Content Include="AxClass\DyxCustomWorkflowTypeSubmitManager">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowTypeSubmitManager</Name>
+      <Link>Classes\DyxCustomWorkflowTypeSubmitManager</Link>
+    </Content>
+    <Content Include="AxEnum\DyxCustomWorkflowAkmalBaseEnum">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowAkmalBaseEnum</Name>
+      <Link>Base Enums\DyxCustomWorkflowAkmalBaseEnum</Link>
+    </Content>
+    <Content Include="AxForm\DyxCustomWorkflowForm">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowForm</Name>
+      <Link>Forms\DyxCustomWorkflowForm</Link>
+    </Content>
+    <Content Include="AxMenuExtension\AccountsReceivable.DyxBootcampTechnical">
+      <SubType>Content</SubType>
+      <Name>AccountsReceivable.DyxBootcampTechnical</Name>
+      <Link>Menu Extensions\AccountsReceivable.DyxBootcampTechnical</Link>
+    </Content>
+    <Content Include="AxMenuItemAction\DyxCustomWorkflowApprovalApprove">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowApprovalApprove</Name>
+      <Link>Action Menu Items\DyxCustomWorkflowApprovalApprove</Link>
+    </Content>
+    <Content Include="AxMenuItemAction\DyxCustomWorkflowApprovalDelegateMenuItem">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowApprovalDelegateMenuItem</Name>
+      <Link>Action Menu Items\DyxCustomWorkflowApprovalDelegateMenuItem</Link>
+    </Content>
+    <Content Include="AxMenuItemAction\DyxCustomWorkflowApprovalReject">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowApprovalReject</Name>
+      <Link>Action Menu Items\DyxCustomWorkflowApprovalReject</Link>
+    </Content>
+    <Content Include="AxMenuItemAction\DyxCustomWorkflowApprovalRequestChange">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowApprovalRequestChange</Name>
+      <Link>Action Menu Items\DyxCustomWorkflowApprovalRequestChange</Link>
+    </Content>
+    <Content Include="AxMenuItemAction\DyxCustomWorkflowApprovalResubmitMenuItem">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowApprovalResubmitMenuItem</Name>
+      <Link>Action Menu Items\DyxCustomWorkflowApprovalResubmitMenuItem</Link>
+    </Content>
+    <Content Include="AxMenuItemDisplay\DyxCustomWorkflowMenu">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowMenu</Name>
+      <Link>Display Menu Items\DyxCustomWorkflowMenu</Link>
+    </Content>
+    <Content Include="AxQuery\DyxCustomWorkflowQuery">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowQuery</Name>
+      <Link>Simple Queries\DyxCustomWorkflowQuery</Link>
+    </Content>
+    <Content Include="AxTable\DyxCustomWorkflowTable">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowTable</Name>
+      <Link>Tables\DyxCustomWorkflowTable</Link>
+    </Content>
+    <Content Include="AxWorkflowApproval\DyxCustomWorkflowApproval">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowApproval</Name>
+      <Link>Workflow Approvals\DyxCustomWorkflowApproval</Link>
+    </Content>
+    <Content Include="AxWorkflowCategory\DyxCustomWorkflowCategory">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowCategory</Name>
+      <Link>Workflow Categories\DyxCustomWorkflowCategory</Link>
+    </Content>
+    <Content Include="AxWorkflowTemplate\DyxCustomWorkflowType">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowType</Name>
+      <Link>Workflow Types\DyxCustomWorkflowType</Link>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.Common.targets" />
+  <Import Project="$(BuildTasksDirectory)\Microsoft.Dynamics.Framework.Tools.BuildTasks.17.0.targets" />
+</Project>

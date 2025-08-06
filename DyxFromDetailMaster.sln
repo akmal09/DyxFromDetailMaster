@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FC65038C-1B2F-41E1-A629-BED71D161FFF}") = "DyxFromDetailMaster (VAR) [DyxBootcampTechnical]", "DyxFromDetailMaster\DyxFromDetailMaster.rnrproj", "{29D08639-FEDB-48C9-AC0F-520743626AEA}"
+EndProject
+Project("{FC65038C-1B2F-41E1-A629-BED71D161FFF}") = "NumberSequence (VAR) [DyxBootcampTechnical]", "NumberSequence\NumberSequence.rnrproj", "{02C9314D-AF1C-4CEA-B86B-CC8D62DBD73F}"
+EndProject
+Project("{FC65038C-1B2F-41E1-A629-BED71D161FFF}") = "Report (VAR) [DyxBootcampTechnical]", "Report\Report.rnrproj", "{A72A0FFA-1F3D-4322-B27E-12662B07D96C}"
+EndProject
+Project("{FC65038C-1B2F-41E1-A629-BED71D161FFF}") = "DyxDataEntity (VAR) [DyxBootcampTechnical]", "DyxDataEntity\DyxDataEntity.rnrproj", "{C05D394C-2331-4DA0-AC19-C54A4AA127AB}"
+EndProject
+Project("{FC65038C-1B2F-41E1-A629-BED71D161FFF}") = "DyxWorkFlow (VAR) [DyxBootcampTechnical]", "DyxWorkFlow\DyxWorkFlow.rnrproj", "{8B21CA50-57A6-4E17-BC2C-F6E780DC9E85}"
+EndProject
+Project("{FC65038C-1B2F-41E1-A629-BED71D161FFF}") = "DyxApiService (ISV) [Fleet Management]", "DyxApiService\DyxApiService.rnrproj", "{9968F5FF-37F2-45E2-A328-8157E06EB559}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{29D08639-FEDB-48C9-AC0F-520743626AEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29D08639-FEDB-48C9-AC0F-520743626AEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02C9314D-AF1C-4CEA-B86B-CC8D62DBD73F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02C9314D-AF1C-4CEA-B86B-CC8D62DBD73F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A72A0FFA-1F3D-4322-B27E-12662B07D96C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A72A0FFA-1F3D-4322-B27E-12662B07D96C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C05D394C-2331-4DA0-AC19-C54A4AA127AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C05D394C-2331-4DA0-AC19-C54A4AA127AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B21CA50-57A6-4E17-BC2C-F6E780DC9E85}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B21CA50-57A6-4E17-BC2C-F6E780DC9E85}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9968F5FF-37F2-45E2-A328-8157E06EB559}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9968F5FF-37F2-45E2-A328-8157E06EB559}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {093A062A-0DC0-4F83-91C7-35277B02BB6F}
+	EndGlobalSection
+EndGlobal

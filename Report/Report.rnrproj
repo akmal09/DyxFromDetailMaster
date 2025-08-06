@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <BuildTasksDirectory Condition=" '$(BuildTasksDirectory)' == ''">$(MSBuildProgramFiles32)\MSBuild\Microsoft\Dynamics\AX</BuildTasksDirectory>
+    <Model>DyxBootcampTechnical</Model>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <OutputPath>bin</OutputPath>
+    <SchemaVersion>2.0</SchemaVersion>
+    <GenerateCrossReferences>True</GenerateCrossReferences>
+    <RunAppCheckerRules>False</RunAppCheckerRules>
+    <LogAppcheckerDiagsAsErrors>False</LogAppcheckerDiagsAsErrors>
+    <DeployOnline>False</DeployOnline>
+    <ProjectGuid>{a72a0ffa-1f3d-4322-b27e-12662b07d96c}</ProjectGuid>
+    <Name>Report</Name>
+    <RootNamespace>Report</RootNamespace>
+    <StartupType>Class</StartupType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <Configuration>Debug</Configuration>
+    <DBSyncInBuild>True</DBSyncInBuild>
+    <GenerateFormAdaptors>False</GenerateFormAdaptors>
+    <Company>
+    </Company>
+    <Partition>initial</Partition>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DataEntityExpandParentChildRelations>False</DataEntityExpandParentChildRelations>
+    <DataEntityUseLabelTextAsFieldName>False</DataEntityUseLabelTextAsFieldName>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Action Menu Items\" />
+    <Folder Include="Classes\" />
+    <Folder Include="Menus\" />
+    <Folder Include="Output Menu Items\" />
+    <Folder Include="Reports\" />
+    <Folder Include="Tables\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AxClass\DyxCustomerReportContract">
+      <SubType>Content</SubType>
+      <Name>DyxCustomerReportContract</Name>
+      <Link>Classes\DyxCustomerReportContract</Link>
+    </Content>
+    <Content Include="AxClass\DyxCustomerReportController">
+      <SubType>Content</SubType>
+      <Name>DyxCustomerReportController</Name>
+      <Link>Classes\DyxCustomerReportController</Link>
+    </Content>
+    <Content Include="AxClass\DyxCustomerReportDp">
+      <SubType>Content</SubType>
+      <Name>DyxCustomerReportDp</Name>
+      <Link>Classes\DyxCustomerReportDp</Link>
+    </Content>
+    <Content Include="AxMenuItemAction\DyxCustomWorkflowTypeCancelMenuItem">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowTypeCancelMenuItem</Name>
+      <Link>Action Menu Items\DyxCustomWorkflowTypeCancelMenuItem</Link>
+    </Content>
+    <Content Include="AxMenuItemAction\DyxCustomWorkflowTypeSubmitMenuItem">
+      <SubType>Content</SubType>
+      <Name>DyxCustomWorkflowTypeSubmitMenuItem</Name>
+      <Link>Action Menu Items\DyxCustomWorkflowTypeSubmitMenuItem</Link>
+    </Content>
+    <Content Include="AxMenuItemOutput\DyxReportCustOutput">
+      <SubType>Content</SubType>
+      <Name>DyxReportCustOutput</Name>
+      <Link>Output Menu Items\DyxReportCustOutput</Link>
+    </Content>
+    <Content Include="AxMenu\DyxCustMenu">
+      <SubType>Content</SubType>
+      <Name>DyxCustMenu</Name>
+      <Link>Menus\DyxCustMenu</Link>
+    </Content>
+    <Content Include="AxReport\DyxReportCustomer">
+      <SubType>Content</SubType>
+      <Name>DyxReportCustomer</Name>
+      <Link>Reports\DyxReportCustomer</Link>
+    </Content>
+    <Content Include="AxTable\DyxCustomerReportTemp">
+      <SubType>Content</SubType>
+      <Name>DyxCustomerReportTemp</Name>
+      <Link>Tables\DyxCustomerReportTemp</Link>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.Common.targets" />
+  <Import Project="$(BuildTasksDirectory)\Microsoft.Dynamics.Framework.Tools.BuildTasks.17.0.targets" />
+</Project>
